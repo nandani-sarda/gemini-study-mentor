@@ -21,6 +21,13 @@ cp .env.example .env
 
 ## Usage
 
+### Web UI
+```bash
+python server.py
+# Open http://127.0.0.1:8000 in your browser
+```
+
+### CLI
 ```bash
 python mentor.py
 ```
